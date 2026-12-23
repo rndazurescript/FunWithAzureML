@@ -5,6 +5,6 @@
 numpy==1.22.0
 pandas==0.25.3
 sklearn-pandas==1.7.0
-lightgbm==2.3.0
+lightgbm==4.7.0
 joblib==1.2.0
 azureml-sdk==1.19.0
